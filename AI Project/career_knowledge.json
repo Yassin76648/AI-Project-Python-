@@ -1,0 +1,142 @@
+     {
+        "Web Development": {
+            "courses": [
+                {"name": "HTML", "level": "beginner", "duration": 10},
+                {"name": "CSS", "level": "beginner", "duration": 12},
+                {"name": "JavaScript", "level": "intermediate", "duration": 20},
+                {"name": "React.js", "level": "advanced", "duration": 25},
+                {"name": "Node.js", "level": "advanced", "duration": 20},
+                {"name": "Database & MongoDB", "level": "intermediate", "duration": 18}
+            ]
+        },
+        "Data Science": {
+            "courses": [
+                {"name": "Python Basics", "level": "beginner", "duration": 12},
+                {"name": "Statistics", "level": "beginner", "duration": 15},
+                {"name": "Pandas & Numpy", "level": "intermediate", "duration": 18},
+                {"name": "Machine Learning", "level": "advanced", "duration": 25},
+                {"name": "Deep Learning", "level": "advanced", "duration": 30},
+                {"name": "Data Visualization", "level": "intermediate", "duration": 15}
+            ]
+        },
+        "AI Engineer": {
+            "courses": [
+                {"name": "Python for AI", "level": "beginner", "duration": 12},
+                {"name": "Linear Algebra", "level": "intermediate", "duration": 15},
+                {"name": "Neural Networks", "level": "advanced", "duration": 28},
+                {"name": "Natural Language Processing", "level": "advanced", "duration": 22}
+            ]
+        },
+        "Cybersecurity Specialist": {
+            "courses": [
+                {"name": "Networking Basics", "level": "beginner", "duration": 12},
+                {"name": "Linux Fundamentals", "level": "beginner", "duration": 15},
+                {"name": "Ethical Hacking", "level": "intermediate", "duration": 22},
+                {"name": "Web Application Security", "level": "advanced", "duration": 20},
+                {"name": "Penetration Testing", "level": "advanced", "duration": 25}
+            ]
+        },
+        "Mobile App Developer": {
+            "courses": [
+                {"name": "Java for Android", "level": "beginner", "duration": 14},
+                {"name": "Kotlin", "level": "intermediate", "duration": 18},
+                {"name": "Flutter & Dart", "level": "advanced", "duration": 25}
+            ]
+        },
+        "Network Engineer": {
+            "courses": [
+                {"name": "Networking Basics", "level": "beginner", "duration": 10},
+                {"name": "Routing and Switching", "level": "intermediate", "duration": 20},
+                {"name": "Network Security", "level": "advanced", "duration": 25},
+                {"name": "Cloud Networking", "level": "advanced", "duration": 20}
+            ]
+        },
+     
+        "DevOps Engineer": {
+            "courses": [
+                {"name": "Linux Basics", "level": "beginner", "duration": 12},
+                {"name": "Docker & Containers", "level": "intermediate", "duration": 20},
+                {"name": "CI/CD Pipelines", "level": "advanced", "duration": 25},
+                {"name": "Kubernetes", "level": "advanced", "duration": 30}
+            ]
+        },
+      
+        "Database Administrator": {
+            "courses": [
+                {"name": "Database Design", "level": "beginner", "duration": 12},
+                {"name": "SQL Fundamentals", "level": "intermediate", "duration": 18},
+                {"name": "Database Optimization", "level": "advanced", "duration": 20}
+            ]
+        },
+        "UI/UX Designer": {
+            "courses": [
+                {"name": "Introduction to UI/UX", "level": "beginner", "duration": 10},
+                {"name": "Figma Basics", "level": "beginner", "duration": 12},
+                {"name": "Prototyping & Wireframing", "level": "intermediate", "duration": 18},
+                {"name": "User Research & Testing", "level": "advanced", "duration": 20}
+            ]
+        },
+        "IT Support Specialist": {
+            "courses": [
+                {"name": "Computer Basics", "level": "beginner", "duration": 10},
+                {"name": "Hardware & Software Troubleshooting", "level": "intermediate", "duration": 15},
+                {"name": "Customer Support Skills", "level": "advanced", "duration": 15}
+            ]
+        },
+        "Machine Learning Engineer": {
+            "courses": [
+                {"name": "Python & Libraries", "level": "beginner", "duration": 12},
+                {"name": "Supervised & Unsupervised Learning", "level": "intermediate", "duration": 20},
+                {"name": "Model Deployment", "level": "advanced", "duration": 22}
+            ]
+        },
+        "Business Analyst": {
+            "courses": [
+                {"name": "Excel & Data Analysis", "level": "beginner", "duration": 10},
+                {"name": "Business Intelligence Tools", "level": "intermediate", "duration": 15},
+                {"name": "Requirements Gathering", "level": "advanced", "duration": 20}
+            ]
+        },
+        "Blockchain Developer": {
+            "courses": [
+                {"name": "Blockchain Basics", "level": "beginner", "duration": 12},
+                {"name": "Smart Contracts", "level": "intermediate", "duration": 18},
+                {"name": "DApps Development", "level": "advanced", "duration": 22}
+            ]
+        },
+        "Computer Vision Engineer": {
+            "courses": [
+                {"name": "Image Processing", "level": "beginner", "duration": 12},
+                {"name": "OpenCV & Python", "level": "intermediate", "duration": 18},
+                {"name": "Object Detection", "level": "advanced", "duration": 22}
+            ]
+        },
+        "Robotics Engineer": {
+            "courses": [
+                {"name": "Mechanics Basics", "level": "beginner", "duration": 12},
+                {"name": "Microcontrollers", "level": "intermediate", "duration": 18},
+                {"name": "Autonomous Systems", "level": "advanced", "duration": 25}
+            ]
+        },
+        "Embedded Systems Developer": {
+            "courses": [
+                {"name": "C/C++ Basics", "level": "beginner", "duration": 12},
+                {"name": "Microcontrollers Programming", "level": "intermediate", "duration": 18},
+                {"name": "Real-Time Operating Systems", "level": "advanced", "duration": 22}
+            ]
+        },
+        "AR/VR Developer": {
+            "courses": [
+                {"name": "3D Modeling Basics", "level": "beginner", "duration": 12},
+                {"name": "Unity for AR/VR", "level": "intermediate", "duration": 20},
+                {"name": "AR/VR Interaction Design", "level": "advanced", "duration": 25}
+            ]
+        },
+        "Technical Writer": {
+            "courses": [
+                {"name": "Technical Writing Basics", "level": "beginner", "duration": 10},
+                {"name": "Tools like Markdown", "level": "intermediate", "duration": 12},
+                {"name": "Writing for APIs & Docs", "level": "advanced", "duration": 15}
+            ]
+        }
+    }
